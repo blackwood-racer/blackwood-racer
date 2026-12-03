@@ -4,7 +4,7 @@ Welcome to my repository.
 - 🌱 I’m currently learning more advanced Python and JS.
 - 👯 I’m looking to collaborate on any fun LLM projects that involve aviation or motorsports.
 - 🤔 I’m looking to learn more from you and grow my knowledge base, creating coding connections and friends!
-- 💬 Ask me about why I'm called blackwood ## racer!
+- 💬 Ask me about why I'm called "racer"! 
 - 📫 How to reach me: https://github.com/blackwood-racer
 - ⚡ Fun fact: My favorite car is the 1971 Chevy Camaro SS. I melt at the sound of their vintage V8 rumble. 💪
   
